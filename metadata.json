@@ -1,0 +1,6 @@
+{
+  "name": "Doxify",
+  "description": "Doxify is a powerful offline document scanner and PDF creator clone of CamScanner. Capture, crop, enhance with filters (Magic Color, Grayscale, B&W), organize documents, and share as PDFs completely offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
